@@ -112,6 +112,20 @@ O time tecnico é de longe talvez o que mais pessoas vão querer participar, poi
 - Criar integração com plataforma de ingressos e palestras.
   - links ou outras integrações
 
+#### Atualizando o redirecionamento do site principal (pythonbrasil.org.br)
+
+O endereço principal da comunidade, [pythonbrasil.org.br](https://pythonbrasil.org.br), não hospeda conteúdo próprio: ele apenas redireciona quem acessa para o site da edição atual do evento (por exemplo, `2025.pythonbrasil.org.br`). A cada nova edição, esse redirecionamento precisa ser atualizado pelo Time Técnico, e isso é feito com um Pull Request no repositório [pythonbrasil.org.br](https://github.com/pythonbrasil/pythonbrasil.org.br):
+
+1. Faça um fork do repositório `pythonbrasil/pythonbrasil.org.br` e clone o seu fork.
+2. Crie uma branch para a alteração (ex.: `atualiza-redirecionamento-2026`).
+3. Edite o arquivo `index.html`, que contém apenas o redirecionamento:
+   - Na linha do `<meta http-equiv="refresh" ...>`, troque a URL para o endereço da nova edição (ex.: `url=https://2026.pythonbrasil.org.br`);
+   - Atualize também o texto e o link exibidos no corpo da página (ex.: "Redirecionando para o site da Python Brasil 2026").
+4. Envie as alterações para o seu fork e abra o Pull Request para a branch principal do repositório original, descrevendo a troca do ano.
+5. Depois do merge, confira se https://pythonbrasil.org.br já redireciona para o site da nova edição.
+
+> Só atualize o redirecionamento quando o site da nova edição já estiver no ar; antes disso, o endereço principal deve continuar apontando para a edição atual.
+
 ### Time de Conteúdo
 
 Responsável por gerenciar a grade de atividades oficiais do evento como palestras, tutoriais, assembleias, keynotes.
